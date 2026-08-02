@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Meri Beti ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+overflow:hidden;
+}
+
+.page{
+display:none;
+height:100vh;
+width:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:25px;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+font-size:clamp(2rem,5vw,4rem);
+margin-bottom:20px;
+color:#ff5c8a;
+text-shadow:0 0 15px #ff5c8a;
+}
+
+p{
+max-width:750px;
+line-height:1.9;
+font-size:1.15rem;
+}
+
+.btn{
+padding:14px 30px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-size:18px;
+margin-top:25px;
+background:#ff5c8a;
+color:white;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 25px rgba(255,92,138,.3);
+max-width:800px;
+}
+
+#error{
+font-size:20px;
+line-height:2;
+color:#ff7ea5;
+}
+
+#choice{
+width:100%;
+height:260px;
+position:relative;
+margin-top:20px;
+}
+
+#yes{
+background:#00c853;
+color:white;
+}
+
+#no{
+position:absolute;
+background:#ff1744;
+color:white;
+}
+
+.gift{
+font-size:120px;
+cursor:pointer;
+animation:jump 1.5s infinite;
+}
+
+@keyframes jump{
+50%{transform:translateY(-15px);}
+}
+
+.heart{
+position:absolute;
+font-size:24px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(110vh);}
+}
+
+.final{
+font-size:1.25rem;
+line-height:2;
+max-width:850px;
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+
+<div class="page active" id="p1">
+<div class="card">
+<h1>❤️ Hey Meri Beti ❤️</h1>
+
+<p>
+Breaking News 🚨<br><br>
+
+Aaj ek bahut badi galti ho gayi hai... 😭<br><br>
+
+Aur us galti ka zimmedar main hoon.
+</p>
+
+<button class="btn" onclick="showPage(2)">
+Kya Hua? 👀
+</button>
+</div>
+</div>
+
+<!-- PAGE 2 -->
+
+<div class="page" id="p2">
+<div class="card">
+<h1>🤦‍♂️ Confession</h1>
+
+<p>
+Mujhe laga main bas apni opinion de raha tha...<br><br>
+
+Par lagta hai meri processing unit thodi kharab ho gayi thi. 😭<br><br>
+
+Result:<br>
+Meri Beti gussa ho gayi 💔<br><br>
+
+Aur honestly...<br>
+ye achievement unlock karne ka koi plan nahi tha.
+</p>
+
+<button class="btn" onclick="showPage(3)">
+Continue 😔
+</button>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+
+<div class="page" id="p3">
+<div class="card">
+
+<h1>⚠ SYSTEM CRASH</h1>
+
+<div id="error">
+
+CRITICAL ERROR<br><br>
+
+Boyfriend Brain v1.0 crashed 💥<br><br>
+
+Cause:<br>
+Unnecessary comment on dress 👗<br><br>
+
+Damage:<br>
+Meri Beti's Mood 📉<br><br>
+
+Recovery Status:<br>
+Trying Very Hard 😭
+
+</div>
+
+<button class="btn" onclick="showPage(4)">
+Attempt Repair 🔧
+</button>
+
+</div>
+</div>
+
+<!-- PAGE 4 -->
+
+<div class="page" id="p4">
+<div class="card">
+
+<h1>🥺 Ek Chance?</h1>
+
+<p>
+System wants to know:<br>
+Kya gussa thoda sa kam ho sakta hai?
+</p>
+
+<div id="choice">
+
+<button class="btn" id="yes" onclick="showPage(5)">
+Hmmm... Theek Hai 💖
+</button>
+
+<button class="btn" id="no">
+Bilkul Nahi 😒
+</button>
+
+</div>
+
+</div>
+</div>
+
+<!-- PAGE 5 -->
+
+<div class="page" id="p5">
+<div class="card">
+
+<h1>🎁 Compensation Package</h1>
+
+<div class="gift" onclick="giftOpen()">
+🎁
+</div>
+
+<p>
+Click karke dekho andar kya hai 😌
+</p>
+
+</div>
+</div>
+
+<!-- PAGE 6 -->
+
+<div class="page" id="p6">
+<div class="card">
+
+<h1>❤️ Sorry Meri Beti ❤️</h1>
+
+<p class="final">
+
+Main abhi koi lamba lecture nahi dunga. ❤️<br><br>
+
+Bas itna bolna tha ki agar meri baat buri lagi,
+to uske liye genuinely sorry. 😔<br><br>
+
+Mera intention tumhe hurt karna nahi tha.<br><br>
+
+Aur haan...<br><br>
+
+Aaj ke baad main fashion expert banne ki acting bhi nahi karunga. 😂<br><br>
+
+Tum jo pehno usse zyada important tumhari smile hai. ❤️<br><br>
+
+Ab gussa meter thoda sa kam kar do na... 🥹
+
+</p>
+
+<button class="btn" onclick="heartRain()">
+😌 Gussa Meter Kam Karo
+</button>
+
+</div>
+</div>
+
+<script>
+
+function showPage(num){
+document.querySelectorAll(".page").forEach(page=>{
+page.classList.remove("active");
+});
+document.getElementById("p"+num).classList.add("active");
+}
+
+const noBtn=document.getElementById("no");
+
+noBtn.addEventListener("mouseover",()=>{
+
+let x=Math.random()*75;
+let y=Math.random()*70;
+
+noBtn.style.left=x+"%";
+noBtn.style.top=y+"%";
+
+const msgs=[
+"Error 403 😆",
+"No option disabled 😂",
+"System recommends Yes ❤️",
+"Permission Denied 😎",
+"Gussa detected 😭"
+];
+
+alert(msgs[Math.floor(Math.random()*msgs.length)]);
+
+});
+
+function giftOpen(){
+
+alert(
+"🎁 COMPENSATION PACKAGE 🎁\n\n"+
+"🌹 100 Compliments\n"+
+"🍦 1 Ice Cream Treat\n"+
+"👗 Zero Dress Reviews Forever\n"+
+"❤️ One Genuine Sorry"
+);
+
+showPage(6);
+
+}
+
+function heartRain(){
+
+for(let i=0;i<80;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+}
+
+alert("Yayyy ❤️ Gussa Meter Reduced Successfully 😌");
+}
+</script>
+
+</body>
+</html>
